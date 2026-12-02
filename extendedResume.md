@@ -1,22 +1,22 @@
 # Mircea Vasiliniuc
 
-_Software Engineering Manager | Lead Mobile Engineer_
+_Engineering Manager | Delivery Manager | Staff Mobile Engineer_
 
 hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [https://mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
 
 ## Summary
 
-I'm a product-oriented engineering leader, a long-time promoter of automation, professional growth, and team coordination. Most of my experience is in the financial sector and consumer technology.
+I'm an engineering leader centered on product impact. I turn customer needs into shipped features while keeping teams motivated through clear goals and recognition. Most of my experience (**15+ years**) is in the **financial sector** and **consumer technology**.
 
-My current focus is on adapting AI-driven workflows within constrained development ecosystems. My previous roles include department manager, software engineering manager, delivery manager, lead mobile engineer, technical consultant, co-founder, and mentor.
+My current focus is on adapting AI-driven workflows within constrained development ecosystems. My previous roles include software engineering manager, delivery manager, staff mobile engineer, co-founder, and mentor.
 
-My latest leadership role involved building a mobile department from the ground up, growing it to 34 specialists while delivering banking and trading mobile apps used by more than 1.5 million people.
+My latest leadership role involved building a mobile department from the ground up, growing it to **34 specialists **while delivering **banking** and **trading** mobile apps used by more than 1.5 million people.
 
 What I'm interested in:
 
 - Complex ecosystems, whether in technology, stakeholder management, operations, or market dynamics
 - Designing automation while preserving human agency and system integrity
-- Digital transformation initiatives
+
 - Building and leading versatile teams
 
 ## Experience
@@ -38,10 +38,9 @@ _Cluj-Napoca, Romania / Nuremberg, Germany_
 
 _Head of Mobile Engineering · Apr 2020 – Jun 2025_
 
-Built the Mobile Department from the ground up in the banking and trading sector, a highly constrained environment that demands sustained focus, collaboration, and proficiency.
+- Built & led the Mobile Department from the ground up to 34 engineers across Android and iOS platforms mainly specialised in fintech or banking sector (high standards, fast delivery in constrained environments)
 
-- Led the Mobile Department, growing it to 34 developers across Android and iOS
-- Created a leadership structure of 5 team leads.
+- Created a leadership structure of 5 team leads
 - Owned recruitment, career development, and performance management
 - Defined and executed the Mobile Department strategy across the Android and iOS teams
 - Planned the budget and allocated resources
@@ -56,10 +55,9 @@ Built the Mobile Department from the ground up in the banking and trading sector
 
 _Delivery Manager · Sep 2019 – Jun 2025_
 
-Owned delivery quality and timelines of 34 specialists, for 50+ major features across more than 1 million lines of proprietary code.
-
-- Oversaw delivery across multiple banking and trading mobile projects, where my department supplied more than 80% of the mobile development capacity. Applications: [Consorsbank, Consorsbank Pro](https://www.consorsbank.de/web/Service-Beratung/Mobile-App) and [BNP Paribas Wealth Management](https://www.wealthmanagement.bnpparibas.de/web/Das-Team/Wie-wir-arbeiten/Digital/App)
-- Contributed to strategic planning and stakeholder discussions, identifying needs and proposing solutions
+- Owned delivery quality and timelines of 34 specialists, for 50+ major features across more than 1 million lines of proprietary code.
+- Oversaw delivery across multiple banking and trading mobile projects, where my department supplied more than 80% of the mobile development capacity (Agile setup). Applications: [Consorsbank, Consorsbank Pro](https://www.consorsbank.de/web/Service-Beratung/Mobile-App) and [BNP Paribas Wealth Management](https://www.wealthmanagement.bnpparibas.de/web/Das-Team/Wie-wir-arbeiten/Digital/App)
+- Contributed to strategic planning and stakeholder discussions, identifying needs and proposing solutions (Agile Framework)
 - Advised on overall project team structure, resource allocation, and delivery planning
 - Anticipated and mitigated delivery risks, resolving organizational, technical, and product-related blockers to avoid major delays
 - Coordinated SDLC, ticketing/story templates, DOD/DOR, design-to-development handover,  feature technical templates, quality standards, security guidelines, CI/CD streams (GitLab CI/CD, Jenkins, Fastlane)
@@ -69,12 +67,12 @@ Owned delivery quality and timelines of 34 specialists, for 50+ major features a
 - Set up communication channels as needed and kept information flowing quickly across Mobile, Product, Services, Content, UI/UX, Business, Compliance, DevOps, and Security teams, on projects with 40+ mobile developers and 100+ contributors
 - Delivered major project objectives consistently on schedule, with no significant delays or quality issues, earning positive feedback from business stakeholders and end users
 
-_Lead Mobile Engineer · Apr 2019 – Jun 2025_
+_Staff Mobile Engineer · Apr 2019 – Jun 2025_
 
-Held the lead contributor role on banking and trading apps currently used by 1.5M+ people.
-
+- Held the lead contributor role on banking and trading apps currently used by 1.5M+ people.
 - Led the transition from a legacy codebase to a modern mobile architecture, extending existing features while introducing new technologies, industry-standard capabilities, and development practices: a Swift 5.5-only codebase with SwiftUI, Combine, and partial Swift Testing adoption on iOS; Kotlin 2.0, Jetpack Compose, and Coroutines on Android; and MVVM+C+I as the structural feature pattern on both
 - Led the architecture, iOS development, and migration strategy for the complete replacement and extension of the Consorsbank Mobile App, from vision to release; it launched with around 700k users and reached 1.2 million within a year
+- Coordinated technical directions across 5 mobile teams (6-7 developers each)
 - Designed and coordinated project structures, modularization strategies (n-tier, domain-driven), dependency management, and structural patterns to maximize development efficiency, future reusability, and AI readiness
 
 - Ensured the quality gate and technical audit validation by using automated checks on dev side checks (IDE, Linters), CI/CD checks (Sonar, MASVS automated checks), Pen-testing (MobSF)

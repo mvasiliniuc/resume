@@ -1,16 +1,16 @@
 # Mircea Vasiliniuc
 
-_Software Engineering Manager | Lead Mobile Engineer_
+_Engineering Manager | Staff Mobile Engineer | Delivery Lead_
 
 hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](https://mircea.app/) · EN-C2, DE-B1 · [Extended Resume](https://github.com/mvasiliniuc/resume/blob/main/resume.pdf) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/)
 
 ## Summary
 
-I'm a product-oriented engineering leader, a long-time promoter of automation, professional growth, and team coordination. Most of my experience is in the financial sector (BNP Paribas) and consumer technology (Garmin).
+I'm an engineering leader centered on product impact. I turn customer needs into shipped features while keeping teams motivated through clear goals and recognition. Most of my experience (**15+ years**) is in the **financial sector** (BNP Paribas / Consorsbank) and **consumer technology** (Garmin).
 
-My current focus is on adapting AI-driven workflows within constrained development ecosystems. My previous roles include department manager, software engineering manager, delivery manager, lead mobile engineer, technical consultant, co-founder, and mentor.
+My current focus is on adapting AI-driven workflows within constrained development ecosystems. My previous roles include software engineering manager, delivery manager, staff mobile engineer, co-founder, and mentor.
 
-My latest leadership role involved building a mobile department from the ground up, growing it to 34 specialists while delivering banking and trading mobile apps used by more than 1.5 million people.
+My latest leadership role involved building a mobile department from the ground up, growing it to **34 specialists **while delivering **banking** and **trading** apps used by more than **1.5 million** people.
 
 ## Experience
 
@@ -24,11 +24,11 @@ _Remote_
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
 
-### Nexttech / Consorsbank — Head of Mobile Engineering | Delivery Manager | Lead Mobile Developer (Apr 2019 – Jun 2025)
+### Nexttech / Consorsbank — Engineering Manager | Staff Mobile Engineer | Delivery Lead (Apr 2019 – Jun 2025)
 
 _Cluj-Napoca, Romania / Nuremberg, Germany_
 
-- Accountable for delivery quality and timelines of a 34-developer team, shipping 50+ major features across a proprietary codebase of more than 1 million lines
+- Accountable for delivery quality and timelines of a 34-developer team, shipping 50+ major features across a proprietary codebase of more than 1 million lines (Agile setup)
 - Oversaw delivery across multiple banking and trading mobile projects. My department supplied more than 80% of the mobile development capacity for the [Consorsbank, Consorsbank Pro](https://www.consorsbank.de/web/Service-Beratung/Mobile-App) and [BNP Paribas Wealth Management](https://www.wealthmanagement.bnpparibas.de/web/Das-Team/Wie-wir-arbeiten/Digital/App)
 - Led the complete replacement of the Consorsbank App, from architectural vision to release, growing the user base from 700k to 1.2M in 8 months without critical regressions.
 - Proposed and owned the technical stack: Swift 5.5, SwiftUI, Combine, Kotlin 2.0, Jetpack Compose and Coroutines, with MVVM+C as the structural feature pattern.
