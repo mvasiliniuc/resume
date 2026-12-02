@@ -6,11 +6,11 @@ hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](http
 
 ## Summary
 
-I'm an engineering leader centered on product impact. I turn customer needs into shipped features while keeping teams motivated through clear goals and recognition. Most of my experience (**15+ years**) is in the **financial sector** (BNP Paribas / Consorsbank) and **consumer technology** (Garmin).
+I'm an engineering leader focused on product impact. I keep teams energized by linking their work to the bigger picture.
 
-My current focus is on adapting AI-driven workflows within constrained development ecosystems. My previous roles include software engineering manager, delivery manager, staff mobile engineer, co-founder, and mentor.
+In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
 
-My latest leadership role involved building a mobile department from the ground up, growing it to **34 specialists **while delivering **banking** and **trading** apps used by more than **1.5 million** people.
+I have **15+ years **of experience, mostly in the **financial** **sector**** **(BNP Paribas / Consorsbank) and **consumer technology **(Garmin), as an engineering manager, delivery manager, lead mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
 ## Experience
 
