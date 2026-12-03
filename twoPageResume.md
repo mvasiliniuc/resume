@@ -10,7 +10,7 @@ I'm an engineering leader focused on product impact. I keep teams energized by l
 
 In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
 
-I have **15+ years **of experience, mostly in the **financial** **sector**** **(BNP Paribas / Consorsbank) and **consumer technology **(Garmin), as an engineering manager, delivery manager, lead mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
+I have **15+ years **of experience, mostly in the **financial** **sector**** **(BNP Paribas / Consorsbank) and **consumer technology **(Garmin), as an engineering manager, delivery manager, staff mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
 ## Experience
 
