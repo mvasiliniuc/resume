@@ -97,7 +97,7 @@
           "id": "01a13177-e6cf-7477-90dc-690ac3b04b5f",
           "hidden": false,
           "company": "Nexttech / Consorsbank",
-          "position": "Engineering Manager | Lead Mobile Engineer | Delivery Lead",
+          "position": "Engineering Manager | Lead Mobile Engineer | Delivery Manager",
           "location": "Cluj-Napoca, Romania / Nuremberg, Germany",
           "period": "Apr 2019 – Jun 2025",
           "dates": {
@@ -150,7 +150,7 @@
             "label": "",
             "inlineLink": true
           },
-          "description": "<p data-resume-whitespace=\"preserve\">Completely changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 12 developers. I coordinated other 4 iOS developers. I was involved in all phases, from concept to release with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5 million users.</p>",
+          "description": "<p data-resume-whitespace=\"preserve\">Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5M users.</p>",
           "roles": []
         },
         {
@@ -170,14 +170,14 @@
             "label": "",
             "inlineLink": true
           },
-          "description": "<p data-resume-whitespace=\"preserve\">Extended the iOS support of MoSync SDK, an open source library for cross-platform app development.</p>",
+          "description": "<p data-resume-whitespace=\"preserve\">Extended the iOS support of MoSync SDK, a open source library for cross-platform app development (C++/html/js).</p>",
           "roles": []
         },
         {
           "id": "01a131c9-8090-7406-8b94-2ad5aaf2b46e",
           "hidden": false,
           "company": "Garmin",
-          "position": "C/C++ Developer on badaOS apps and automotive navigation (WinCE)",
+          "position": "C/C++ Developer on badaOS apps and embedded automotive navigation (WinCE)",
           "location": "Cluj-Napoca, Romania / Böblingen, Germany",
           "period": "Oct 2011 – Dec 2012",
           "dates": {

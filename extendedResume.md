@@ -27,7 +27,7 @@ _Valencia, Spain_
 
 - Build MCP servers that expose regulations and mobile security guidelines for banking and trading software development, such as customized PSD2/SCA and OWASP MASVS with extra control groups
 - Build agentic safety execution gates, such as a Python policy engine that restricts changes to sensitive project areas like code signing
-- Create agentic skills that support mobile development, covering security review, mock generation for platform frameworks such as PassKit, and business-to-code alignment review
+- Create agentic skills that support automation in mobile development, covering security review, mock generation for platform frameworks such as PassKit, and business specific compliance review (SCA)
 - Consult on the technical recruitment of mobile developers for partner companies
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
@@ -39,15 +39,16 @@ _Cluj-Napoca, Romania / Nuremberg, Germany_
 _Head of Mobile Engineering · Apr 2020 – Jun 2025_
 
 - Built & led the Mobile Department from the ground up to 34 engineers across Android and iOS platforms mainly specialised in fintech or banking sector (high standards, fast delivery in constrained environments)
+- Owned recruitment, career development, and performance management
 
 - Created a leadership structure of 5 team leads
-- Owned recruitment, career development, and performance management
+
 - Defined and executed the Mobile Department strategy across the Android and iOS teams
 - Planned the budget and allocated resources
 - Established and strengthened cross-department collaboration beyond individual projects, such as a general backend-to-mobile handover and performance and career management refined with People & Culture
 - Launched and ran 2 internship programs, keeping 6 of 8 interns as developers
 - Designed the onboarding program, bringing new developers to team velocity in 2–3 sprints on average
-- Owner of the UIKit Catalog, application theming, and Design to Developer handover process
+
 - Created technical transition programs that enabled 8 developers to work on a sibling mobile platform or backend
 - Ran monthly technical sessions on Mobile Engineering, and, in the final 2 years, company-wide sessions on AI toolsets
 - Designed the Mobile Department's proficiency framework, focused on digital footprint, effort and impact visibility, information transparency, effective communication, and objective assessments
@@ -61,22 +62,24 @@ _Delivery Manager · Sep 2019 – Jun 2025_
 - Advised on overall project team structure, resource allocation, and delivery planning
 - Anticipated and mitigated delivery risks, resolving organizational, technical, and product-related blockers to avoid major delays
 - Coordinated SDLC, ticketing/story templates, DOD/DOR, design-to-development handover,  feature technical templates, quality standards, security guidelines, CI/CD streams (GitLab CI/CD, Jenkins, Fastlane)
-- Organized workshops, focus groups, and external support initiatives to address potential blockers and capability gaps
+- Organized workshops, focus groups, coaching sessions and external support initiatives to address potential blockers or capability gaps
+- Observe team motivation and countered demotivating factors, in-time, through coaching sessions, protected focus time, and rotation strategies
 - Monitored partner satisfaction, identified areas for improvement, and strengthened collaboration through detailed reporting and reallocating expertise where needed
-- Monitored team motivation and countered demotivating factors through coaching sessions, protected focus time, and rotation strategies
+
 - Set up communication channels as needed and kept information flowing quickly across Mobile, Product, Services, Content, UI/UX, Business, Compliance, DevOps, and Security teams, on projects with 40+ mobile developers and 100+ contributors
 - Delivered major project objectives consistently on schedule, with no significant delays or quality issues, earning positive feedback from business stakeholders and end users
 
-_Staff Mobile Engineer · Apr 2019 – Jun 2025_
+_Lead Mobile Engineer · Apr 2019 – Jun 2025_
 
 - Held the lead contributor role on banking and trading apps currently used by 1.5M+ people.
 - Led the transition from a legacy codebase to a modern mobile architecture, extending existing features while introducing new technologies, industry-standard capabilities, and development practices: a Swift 5.5-only codebase with SwiftUI, Combine, and partial Swift Testing adoption on iOS; Kotlin 2.0, Jetpack Compose, and Coroutines on Android; and MVVM+C+I as the structural feature pattern on both
 - Led the architecture, iOS development, and migration strategy for the complete replacement and extension of the Consorsbank Mobile App, from vision to release; it launched with around 700k users and reached 1.2 million within a year
 - Coordinated technical directions across 5 mobile teams (6-7 developers each)
+
 - Designed and coordinated project structures, modularization strategies (n-tier, domain-driven), dependency management, and structural patterns to maximize development efficiency, future reusability, and AI readiness
 
 - Ensured the quality gate and technical audit validation by using automated checks on dev side checks (IDE, Linters), CI/CD checks (Sonar, MASVS automated checks), Pen-testing (MobSF)
-- Responsible for Design to Developer Handover (via Figma) and creating of the UI Kit to be used by all teams inside the project (40+ developers)
+- Responsible for Design to Developer Handover (via Figma) and creating of the UI Kit (components catalog and theming) to be used by all teams inside the project (40+ developers)
 
 - Contributed to information architecture and cross-platform feature parity initiatives
 - Led the core team that designed and implemented critical features: user migration, client onboarding, authentication, authorization, and transactions (PSD2/SCA)
@@ -101,21 +104,21 @@ _Nuremberg, Bavaria, Germany_
 
 _Technical Lead · Sep 2016 – Apr 2019_
 
-- Led a team of 6 iOS developers, owning task management and technical decisions
+- Led a team of 6 iOS developers, owning task management and technical decisions. Worked close with the Android technical lead, extending technical influence to the entire mobile team of 12
+- Piloted industry standards, new internal tools, OS integrations within apps, POCs, and hackathons
+- Reconstructed the SDLC, raised team productivity by enforcing templates (ticketing, PRD, tech docs, CMS handoff, PRs)
 - Migrated the codebase from SVN to Git, set up branch management, and ran Git training sessions
 - Introduced the code review process (via Bitbucket and GitLab)
 - Wrote development guidelines (Confluence and Markdown) and code samples (Xcode Templates)
 - Ran training sessions and mentored developers
 - Introduced Swift, CocoaPods, and Carthage into mobile development
 - Standardized and expanded code quality by introducing modern unit testing, taking 12 core modules from no code coverage to 80%, integration tests, dev machine checks, hooks, CI scanners.
-- Designed client-side features and the overall architecture
+- Designed client-side features and the overall architecture across a 30+ modules framework.
 - Improved delivery output by adding automated delivery docs and API integrity checks
 - Contributed to release management
 - Supported customer integration of the B2B libraries for 3 banks: BNL, BNP BDDF, and Fortis
-- Reconstructed the SDLC, raised team productivity by enforcing templates (ticketing, PRD, tech docs, CMS handoff, PRs)
-- Worked with the Android technical lead, extending technical influence to the 6-developer Android team
+
 - Evaluated iOS developers and interviewed 10–20 candidates, 4 of whom were hired
-- Piloted industry standards, new internal tools, OS integrations within apps, POCs, and hackathons
 
 _Senior iOS Developer · Feb 2016 – Apr 2019_
 
@@ -147,16 +150,16 @@ Combined the roles of software engineer, technical advisor on internal projects,
 
 _Cluj-Napoca, Romania_
 
-Worked mainly on Garmin Connect™ Mobile (GCM) in a team of 8.
+Worked mainly on Garmin Connect™ Mobile (GCM) in a team of 8 other iOS developers.
 
 - Released GCM 2.0 as planned, with a new design and many new features, earning positive feedback and a significant increase in the user base. Soon after the release, the GCM applications (iOS and Android), reached 5 million users
-- Rewrote around 60% of the app for 2.0, most of which still forms the backbone of the app
+- Rewrote around 60% of the app for 2.0 (in Objective-C), most of which still forms the backbone of the app
 - Restructured the UI in a major rebuild, along with critical areas like the networking and business layers
 - Designed and developed new features, binding client-server, and wrote technical design docs used by both iOS and Android
 - Coordinated the work of 4 iOS developers
 - Drove cross-team collaboration with multiple iOS teams around the world and across departments (Android, Backend, Design, Product)
 - Improved the CI with linters, automation, hooks, and Gerrit extensions
-- Developed mostly in Objective-C, using C/C++ for extensions and maintenance in some modules
+- Wrote C/C++ for extensions and maintenance in low-level modules related to bluetooth and device interactions
 
 Technologies: Gerrit, JIRA, Xcode toolset, Fabric, Jenkins, C/C++, Objective-C. Mobile architectures: MVVM, MVP
 
@@ -180,7 +183,7 @@ Technologies: C/C++, Objective-C, Java, C#, Ruby, Python, Git, JIRA (Scrum)
 
 _Cluj-Napoca, Romania / Böblingen, Germany_
 
-- Developed and maintained performance measurement tools for an automotive navigation application (C/C++ on Windows Embedded CE); identified and fixed performance issues, cutting rerouting time in specific scenarios from 20+ seconds to 4 (6-month project, team of 3)
+- Developed and maintained performance measurement tools for an embedded automotive navigation application (C/C++ on Windows Embedded CE); identified and fixed performance issues, cutting rerouting time in specific scenarios from 20+ seconds to 4 (6-month project, team of 3)
 - Developed and maintained a navigation app on the bada mobile platform (6-month project, team of 6, Agile):
 
   - Built and refactored lifecycle event handling
@@ -236,7 +239,7 @@ Thesis on the evolution of LLMs: outlines how a GPT-2 model was created and trai
 
 _Cluj-Napoca, Romania_
 
-Thesis: Concurrency in Distributed Database Systems.
+Thesis on Concurrency in Distributed Database Systems.
 
 [https://www.cs.ubbcluj.ro/en/](https://www.cs.ubbcluj.ro/en/)
 

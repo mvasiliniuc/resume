@@ -24,7 +24,7 @@ _Remote_
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
 
-### Nexttech / Consorsbank — Engineering Manager | Lead Mobile Engineer | Delivery Lead (Apr 2019 – Jun 2025)
+### Nexttech / Consorsbank — Engineering Manager | Lead Mobile Engineer | Delivery Manager (Apr 2019 – Jun 2025)
 
 _Cluj-Napoca, Romania / Nuremberg, Germany_
 
@@ -58,7 +58,7 @@ _Nuremberg, Germany_
 
 _Cluj-Napoca, Romania_
 
-Completely changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 12 developers. I coordinated other 4 iOS developers. I was involved in all phases, from concept to release with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5 million users.
+Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5M users.
 
 [https://connect.garmin.com](https://connect.garmin.com/)
 
@@ -66,11 +66,11 @@ Completely changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and 
 
 _Cluj-Napoca, Romania / Stockholm, Sweden_
 
-Extended the iOS support of MoSync SDK, an open source library for cross-platform app development.
+Extended the iOS support of MoSync SDK, a open source library for cross-platform app development (C++/html/js).
 
 [https://en.wikipedia.org/wiki/MoSync](https://en.wikipedia.org/wiki/MoSync)
 
-### Garmin — C/C++ Developer on badaOS apps and automotive navigation (WinCE) (Oct 2011 – Dec 2012)
+### Garmin — C/C++ Developer on badaOS apps and embedded automotive navigation (WinCE) (Oct 2011 – Dec 2012)
 
 _Cluj-Napoca, Romania / Böblingen, Germany_
 
