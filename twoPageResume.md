@@ -1,16 +1,16 @@
 # Mircea Vasiliniuc
 
-_Engineering Manager | Staff Mobile Engineer | Delivery Lead_
+_Engineering Manager & Technical Lead | Mobile Products_
 
 hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](https://mircea.app/) · EN-C2, DE-B1 · [Extended Resume](https://github.com/mvasiliniuc/resume/blob/main/resume.pdf) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/)
 
 ## Summary
 
-I'm an engineering leader focused on product impact. I keep teams energized by linking their work to the bigger picture.
+I'm an engineering leader specialising in large-scale, mobile-first products.
 
 In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
 
-I have **15+ years **of experience, mostly in the **financial** **sector**** **(BNP Paribas / Consorsbank) and **consumer technology **(Garmin), as an engineering manager, delivery manager, staff mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
+I have **15+ years **of experience, mostly in the **financial** **sector **(Consorsbank, BNP Paribas) and **consumer technology **(Garmin), as an engineering manager, delivery manager, lead engineer, and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
 ## Experience
 
@@ -24,7 +24,7 @@ _Remote_
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
 
-### Nexttech / Consorsbank — Engineering Manager | Staff Mobile Engineer | Delivery Lead (Apr 2019 – Jun 2025)
+### Nexttech / Consorsbank — Engineering Manager | Lead Mobile Engineer | Delivery Lead (Apr 2019 – Jun 2025)
 
 _Cluj-Napoca, Romania / Nuremberg, Germany_
 

@@ -1,12 +1,12 @@
 # Mircea Vasiliniuc
 
-_Engineering Manager | Delivery Manager | Staff Mobile Engineer_
+_Engineering Manager & Technical Lead | Mobile Products_
 
 hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [https://mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
 
 ## Summary
 
-I'm an engineering leader focused on product impact. I keep teams energized by linking their work to the bigger picture.
+I'm an engineering leader specialising in large-scale, mobile-first products.
 
 In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
 
