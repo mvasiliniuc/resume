@@ -8,7 +8,7 @@ hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](http
 
 I'm an engineering leader specialising in large-scale, mobile-first products.
 
-In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
+In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists**. Together we delivered **banking** and **trading** apps used by more than **1.5 million people**.
 
 I have **15+ years **of experience, mostly in the **financial** **sector **(Consorsbank, BNP Paribas) and **consumer technology **(Garmin), as an engineering manager, delivery manager, lead engineer, and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
@@ -58,7 +58,7 @@ _Nuremberg, Germany_
 
 _Cluj-Napoca, Romania_
 
-Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5M users.
+Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend and Android. In the period after this release, the apps (iOS / Android) reached 5M users.
 
 [https://connect.garmin.com](https://connect.garmin.com/)
 

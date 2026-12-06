@@ -51,7 +51,7 @@
     "showHeading": true,
     "keepTogether": false,
     "startOnNewPage": false,
-    "content": "<p data-resume-whitespace=\"preserve\">I'm an engineering leader specialising in large-scale, mobile-first products.</p><p data-resume-whitespace=\"preserve\">In my latest leadership role, I built a mobile department from the ground up, growing it to <strong>34 specialists</strong> and delivering <strong>banking</strong> and <strong>trading</strong> apps used by more than <strong>1.5 million people</strong>.</p><p data-resume-whitespace=\"preserve\">I have <strong>15+ years </strong>of experience, mostly in the <strong>financial</strong> <strong>sector </strong>(Consorsbank, BNP Paribas) and <strong>consumer technology </strong>(Garmin), as an engineering manager, delivery manager, lead engineer, and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.</p>"
+    "content": "<p data-resume-whitespace=\"preserve\">I'm an engineering leader specialising in large-scale, mobile-first products.</p><p data-resume-whitespace=\"preserve\">In my latest leadership role, I built a mobile department from the ground up, growing it to <strong>34 specialists</strong>. Together we delivered <strong>banking</strong> and <strong>trading</strong> apps used by more than <strong>1.5 million people</strong>.</p><p data-resume-whitespace=\"preserve\">I have <strong>15+ years </strong>of experience, mostly in the <strong>financial</strong> <strong>sector </strong>(Consorsbank, BNP Paribas) and <strong>consumer technology </strong>(Garmin), as an engineering manager, delivery manager, lead engineer, and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.</p>"
   },
   "sections": {
     "profiles": {
@@ -150,7 +150,7 @@
             "label": "",
             "inlineLink": true
           },
-          "description": "<p data-resume-whitespace=\"preserve\">Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend, Design and Android. In the period after this release, the apps (iOS / Android) reached 5M users.</p>",
+          "description": "<p data-resume-whitespace=\"preserve\">Changed the UI of Garmin Connect™ Mobile (GCM) for version 2.0 and added 20+ features, in a team of 8 iOS developers. I coordinated other 4 iOS developers and improved the CI with linters, automation, hooks, and Gerrit extensions. I was involved in all phases, from concept to release, in continuous collaboration with Product, Design, Backend and Android. In the period after this release, the apps (iOS / Android) reached 5M users.</p>",
           "roles": []
         },
         {

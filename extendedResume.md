@@ -8,7 +8,7 @@ hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [https://mircea.a
 
 I'm an engineering leader specialising in large-scale, mobile-first products.
 
-In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists** and delivering **banking** and **trading** apps used by more than **1.5 million people**.
+In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists**. Together we delivered **banking** and **trading** apps used by more than **1.5 million people**.
 
 I have **15+ years **of experience, mostly in the **financial** **sector** and **consumer technology**, as an engineering manager, delivery manager, staff mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
