@@ -84,7 +84,7 @@ _Cluj Napoca, Romania_
 
 ## Education
 
-### Technical University of Cluj Napoca — Master of Science - MS, Artificial Intelligence (Oct 2021 – Jul 2023)
+### Technical University of Cluj Napoca — Master of Science (MSc), Artificial Intelligence (Oct 2021 – Jul 2023)
 
 _Cluj-Napoca, Romania_
 
@@ -92,7 +92,7 @@ Thesis on the evolution of LLMs, training a GPT-2 model on mobile-specific datas
 
 [https://utcluj.ro](https://utcluj.ro/)
 
-### Babeș-Bolyai University — Bachelor, Computer Science (Oct 2006 – Jul 2009)
+### Babeș-Bolyai University — Bachelor of Science (BSc), Computer Science (Oct 2006 – Jul 2009)
 
 _Cluj-Napoca, Romania_
 

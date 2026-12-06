@@ -72,7 +72,7 @@
           "hidden": false,
           "company": "iGama Apps",
           "position": "Technical Consultant",
-          "location": "Valencia, Spain",
+          "location": "Remote",
           "period": "Oct 2025 – Present",
           "dates": {
             "start": "2025-10",
@@ -90,7 +90,7 @@
         {
           "id": "01a13177-e6cf-7477-90dc-690ac3b04b5f",
           "hidden": false,
-          "company": "Nexttech",
+          "company": "Nexttech / Consorsbank",
           "position": "Head of Mobile Engineering",
           "location": "Cluj-Napoca, Romania / Nuremberg, Germany",
           "period": "Apr 2019 – Jun 2025",
@@ -221,7 +221,7 @@
             "label": "",
             "inlineLink": true
           },
-          "description": "<p data-resume-whitespace=\"preserve\">Worked mainly on Garmin Connect™ Mobile (GCM) in a team of 8 other iOS developers.</p><ul><li><p data-resume-whitespace=\"preserve\">Released GCM 2.0 as planned, with a new design and many new features, earning positive feedback and a significant increase in the user base. Soon after the release, the GCM applications (iOS and Android), reached 5 million users</p></li><li><p data-resume-whitespace=\"preserve\">Rewrote around 60% of the app for 2.0 (in Objective-C), most of which still forms the backbone of the app</p></li><li><p data-resume-whitespace=\"preserve\">Restructured the UI in a major rebuild, along with critical areas like the networking and business layers</p></li><li><p data-resume-whitespace=\"preserve\">Designed and developed new features, binding client-server, and wrote technical design docs used by both iOS and Android</p></li><li><p data-resume-whitespace=\"preserve\">Coordinated the work of 4 iOS developers</p></li><li><p data-resume-whitespace=\"preserve\">Drove cross-team collaboration with multiple iOS teams around the world and across departments (Android, Backend, Design, Product)</p></li><li><p data-resume-whitespace=\"preserve\">Improved the CI with linters, automation, hooks, and Gerrit extensions</p></li><li><p data-resume-whitespace=\"preserve\">Wrote C/C++ for extensions and maintenance in low-level modules related to bluetooth and device interactions</p></li></ul><p data-resume-whitespace=\"preserve\">Technologies: Gerrit, JIRA, Xcode toolset, Fabric, Jenkins, C/C++, Objective-C. Mobile architectures: MVVM, MVP</p>",
+          "description": "<p data-resume-whitespace=\"preserve\">Worked mainly on Garmin Connect™ Mobile (GCM) in a team of 8 other iOS developers.</p><ul><li><p data-resume-whitespace=\"preserve\">Released GCM 2.0 as planned, with a new design and many new features, earning positive feedback and a significant increase in the user base. Soon after the release, the GCM applications (iOS and Android), reached 5 million users</p></li><li><p data-resume-whitespace=\"preserve\">Rewrote around 60% of the app for 2.0 (in Objective-C), most of which still forms the backbone of the app</p></li><li><p data-resume-whitespace=\"preserve\">Restructured the UI in a major rebuild, along with critical areas like the networking and business layers</p></li><li><p data-resume-whitespace=\"preserve\">Designed and developed new features, binding client-server, and wrote technical design docs used by both iOS and Android</p></li><li><p data-resume-whitespace=\"preserve\">Coordinated and reviewed the work of 4 iOS developers</p></li><li><p data-resume-whitespace=\"preserve\">Drove cross-team collaboration with multiple iOS teams around the world and across departments (Android, Backend, Design, Product)</p></li><li><p data-resume-whitespace=\"preserve\">Improved the CI with linters, automation, hooks, and Gerrit extensions</p></li><li><p data-resume-whitespace=\"preserve\">Wrote C/C++ for extensions and maintenance in low-level modules related to bluetooth and device interactions</p></li></ul><p data-resume-whitespace=\"preserve\">Technologies: Gerrit, JIRA, Xcode toolset, Fabric, Jenkins, C/C++, Objective-C. Mobile architectures: MVVM, MVP</p>",
           "roles": []
         },
         {
@@ -319,7 +319,7 @@
           "id": "01a131d1-316f-70a2-9c52-92b8584be0ed",
           "hidden": false,
           "school": "Technical University of Cluj-Napoca",
-          "degree": "Master of Science (MS)",
+          "degree": "Master of Science (MSc)",
           "area": "Artificial Intelligence",
           "grade": "",
           "location": "Cluj-Napoca, Romania",
@@ -563,7 +563,6 @@
           "main": [
             "summary",
             "experience",
-            "skills",
             "education",
             "projects",
             "volunteer",
@@ -575,6 +574,7 @@
             "awards",
             "interests",
             "publications",
+            "skills",
             "languages"
           ]
         }

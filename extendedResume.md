@@ -23,7 +23,7 @@ What I'm interested in:
 
 ### iGama Apps — Technical Consultant (Oct 2025 – Present)
 
-_Valencia, Spain_
+_Remote_
 
 - Build MCP servers that expose regulations and mobile security guidelines for banking and trading software development, such as customized PSD2/SCA and OWASP MASVS with extra control groups
 - Build agentic safety execution gates, such as a Python policy engine that restricts changes to sensitive project areas like code signing
@@ -32,7 +32,7 @@ _Valencia, Spain_
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
 
-### Nexttech (Apr 2019 – Jun 2025)
+### Nexttech / Consorsbank (Apr 2019 – Jun 2025)
 
 _Cluj-Napoca, Romania / Nuremberg, Germany_
 
@@ -156,7 +156,7 @@ Worked mainly on Garmin Connect™ Mobile (GCM) in a team of 8 other iOS develop
 - Rewrote around 60% of the app for 2.0 (in Objective-C), most of which still forms the backbone of the app
 - Restructured the UI in a major rebuild, along with critical areas like the networking and business layers
 - Designed and developed new features, binding client-server, and wrote technical design docs used by both iOS and Android
-- Coordinated the work of 4 iOS developers
+- Coordinated and reviewed the work of 4 iOS developers
 - Drove cross-team collaboration with multiple iOS teams around the world and across departments (Android, Backend, Design, Product)
 - Improved the CI with linters, automation, hooks, and Gerrit extensions
 - Wrote C/C++ for extensions and maintenance in low-level modules related to bluetooth and device interactions
@@ -214,20 +214,9 @@ _Cluj-Napoca, Romania_
 - Developed and maintained an internal ASP.NET time-sheet web app used by 20+ people
 - Took part in analysis, design, and implementation, in a team of 1 senior coordinator and 2 interns
 
-## Skills
-
-- **Programming Languages / Technologies** — Swift, Objective-C, Kotlin, Python, Bash, C/C++, Java, TypeScript, JavaScript, Ruby, KMP
-- **Frontends / Design Systems & Tools** — UIKit, SwiftUI, Compose, React, Qt, Apple Human Interface Guidelines, Material Design, WCAG2Mobile, Figma
-- **AI & Machine Learning** — Coding Agents (Claude Code, Codex, Qwen Code), MCP, Agentic Skills, Context/Harness Engineering, LLM-MAS, RAG, TensorFlow, CUDA, PyTorch
-- **CI/CD & Containers** — GitLab CI/CD, GitHub Actions, Jenkins, Fastlane, Cloudflare Workers, Docker
-- **Databases** — SQLite, Core Data, CloudKit, Firebase Suite, MySQL, PostgreSQL, MongoDB
-- **Security** — OWASP/MASVS, Secure Enclaves, Rooting Detection, Device Binding, Biometrics, Identity Pinning, PSD2/SCA, DPANs
-- **Data / Query / Markup Languages** — JSON, XML, YAML, SQL, GraphQL, Protocol Buffers, Markdown
-- **Reactive Programming** — RxSwift, Combine, Coroutines
-
 ## Education
 
-### Technical University of Cluj-Napoca — Master of Science (MS), Artificial Intelligence (Oct 2021 – Jul 2023)
+### Technical University of Cluj-Napoca — Master of Science (MSc), Artificial Intelligence (Oct 2021 – Jul 2023)
 
 _Cluj-Napoca, Romania_
 
@@ -250,3 +239,14 @@ Thesis on Concurrency in Distributed Database Systems.
 Evaluates the performance of AI-assisted programming in mobile development teams working in native languages such as Kotlin and Swift.
 
 [https://arxiv.org/abs/2308.04736](https://arxiv.org/abs/2308.04736)
+
+## Skills
+
+- **Programming Languages / Technologies** — Swift, Objective-C, Kotlin, Python, Bash, C/C++, Java, TypeScript, JavaScript, Ruby, KMP
+- **Frontends / Design Systems & Tools** — UIKit, SwiftUI, Compose, React, Qt, Apple Human Interface Guidelines, Material Design, WCAG2Mobile, Figma
+- **AI & Machine Learning** — Coding Agents (Claude Code, Codex, Qwen Code), MCP, Agentic Skills, Context/Harness Engineering, LLM-MAS, RAG, TensorFlow, CUDA, PyTorch
+- **CI/CD & Containers** — GitLab CI/CD, GitHub Actions, Jenkins, Fastlane, Cloudflare Workers, Docker
+- **Databases** — SQLite, Core Data, CloudKit, Firebase Suite, MySQL, PostgreSQL, MongoDB
+- **Security** — OWASP/MASVS, Secure Enclaves, Rooting Detection, Device Binding, Biometrics, Identity Pinning, PSD2/SCA, DPANs
+- **Data / Query / Markup Languages** — JSON, XML, YAML, SQL, GraphQL, Protocol Buffers, Markdown
+- **Reactive Programming** — RxSwift, Combine, Coroutines
