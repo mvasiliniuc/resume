@@ -2,7 +2,7 @@
 
 _Engineering Manager & Technical Lead | Mobile Products_
 
-hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](https://mircea.app/) · EN-C2, DE-B1 · [Extended Resume](https://github.com/mvasiliniuc/resume/blob/main/extendedResume.pdf) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/)
+hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [mircea.app](https://mircea.app/) · EN-C2, DE-B1 · [Extended Resume](https://github.com/mvasiliniuc/resume/blob/main/resume.pdf) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/)
 
 ## Summary
 
