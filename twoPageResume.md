@@ -18,28 +18,29 @@ I have **15+ years **of experience, mostly in the **financial** **sector **(Cons
 
 _Remote_
 
-- Build MCP servers that expose regulations and security guidelines for mobile banking (PSD2/SCA,  MASVS)
-- Build agentic safety execution gates (e.g. Python policy engine that restricts changes to code signing)
-- Write agentic skills that support mobile CI (security review, mocked dependencies, business-to-code alignment)
+- Build MCP servers that expose regulations and security guidelines for mobile banking (PSD2/SCA, MASVS).
+- Build agentic safety execution gates (e.g. Python policy engine that restricts changes to code signing).
+- Write agentic skills that support mobile CI (security review, mocked dependencies, business-to-code alignment).
 
 [https://www.igamaapps.com](https://www.igamaapps.com/)
 
-### Nexttech / Consorsbank — Engineering Manager | Lead Mobile Engineer | Delivery Manager (Apr 2019 – Jun 2025)
+### Nexttech / Consorsbank — Head of Mobile | Lead Mobile Engineer | Delivery Manager (Apr 2019 – Jun 2025)
 
 _Cluj-Napoca, Romania / Nuremberg, Germany_
 
-- Accountable for delivery quality and timelines of a 34-developer team, shipping 50+ major features across a proprietary codebase of more than 1 million lines (Agile setup)
-- Oversaw delivery across multiple banking and trading mobile projects. My department supplied more than 80% of the mobile development capacity for the [Consorsbank, Consorsbank Pro](https://www.consorsbank.de/web/Service-Beratung/Mobile-App) and [BNP Paribas Wealth Management](https://www.wealthmanagement.bnpparibas.de/web/Das-Team/Wie-wir-arbeiten/Digital/App)
-- Led the complete replacement of the Consorsbank App, from architectural vision to release, growing the user base from 700k to 1.2M in 8 months without critical regressions.
-- Proposed and owned the technical stack: Swift 5.5, SwiftUI, Combine, Kotlin 2.0, Jetpack Compose and Coroutines, with MVVM+C as the structural feature pattern.
-- Owned or contributed to the design, implementation and review of most security and privacy features: User Migration (from the legacy app to a completely new one), Jailbreak Detection, User Session Management, Secure Live Chat, Transaction Authorisation, Device Binding, Cryptography Store, Wallet Provisioning Sessions, Screenshot Blocking, Analytics Consent, Private Fields, Identity Pinning, Data Caching Policies and Biometrics.
-- Ran usability sessions during Friends & Family releases, gathered user needs from the App Stores and internal channels, and addressed the valid issues, e.g. improving the Device Binding setup steps and post-login funnel rules to reduce drop-off and increase adoption of the new security features.
+- Built the Mobile Department from the ground up to 34 engineers across Android and iOS platforms, department specialised in fintech or banking products (high standards, fast delivery in constrained environments).
+- Accountable for delivery quality and timelines of a 34-developer team, shipping 50+ major features across a proprietary codebase of more than 1 million lines.
+- Oversaw delivery across multiple banking and trading mobile projects, where my department supplied more than 80% of the mobile development capacity (Agile setup). Applications: [Consorsbank, Consorsbank Pro](https://www.consorsbank.de/web/Service-Beratung/Mobile-App) and [BNP Paribas Wealth Management](https://www.wealthmanagement.bnpparibas.de/web/Das-Team/Wie-wir-arbeiten/Digital/App).
+- Led the complete replacement of the Consorsbank App, from architectural vision to release, growing the user base from 700k to 1.2M within a year without critical regressions.
+- Proposed and owned the technical stack: Swift 5.5, SwiftUI, Combine, Kotlin 2.0, Jetpack Compose and Coroutines, with MVVM+C+I as the structural feature pattern.
+- Owned or contributed to the design, implementation and review of most security and privacy features: User Migration (from the legacy app to a completely new one), Jailbreak Detection, User Session Management, Secure Live Chat, Transaction Authorisation, Device Binding, Cryptography Store, Wallet Provisioning Sessions, Screenshot Blocking, Analytics Consent, Private Fields, Certificate (Identity) Pinning, Data Caching Policies and Biometrics.
+- Ran usability sessions during Friends & Family releases, gathered customers' needs from the App Stores and internal channels, and addressed the valid issues, e.g. improving the Device Binding setup steps and post-login funnel rules to reduce drop-off and increase adoption of the new security features.
 - Contributed to the App Store rollout and release activities: code freezes, feature-flag strategy, UAT, SIT, hypercare periods, and hotfix scope and content.
-- Added in-app health-check tools: logging modules, user-facing error codes, app usage metrics, technical analytics and remote troubleshooting. These minimised production issues and maintained a 99% crash-free session rate, with a mean time to detection of 24h and a mean time to resolution of 48h.
+- Added in-app health-check tools: logging modules, user-facing error codes, app usage metrics, technical analytics and remote troubleshooting; These minimised production issues and maintained a 99% crash-free session rate, with a mean time to detection of 24h and a mean time to resolution of 48h.
 - Added performance checks to objectively measure app responsiveness across all devices: profiling, main-thread monitoring, app bundle validation and app launch monitoring.
 - Took part in go/no-go decisions and anticipated risk in sensitive areas. E.g. pushed to hold back a Transaction Authorisation extension until it was behind a feature flag, documented its blast radius and proposed a trade-off.
 - Built MVPs for planned features, such as cryptography synchronisation across all three platforms (iOS, Android and the Java backend), using Docker containers to isolate future backend modules.
-- Set up communication channels as needed and kept information flowing quickly between the Development, Product, Design, Services, Content, Business, Compliance, DevOps and Security teams, on projects with 40+ mobile developers and 100+ contributors.
+- Set up communication channels as needed and kept information flowing quickly between the Development, Product & Stakeholders, Design, Services, Data, CMS, Compliance, DevOps and Security teams, on projects with 40+ mobile developers and 100+ contributors.
 
 [https://www.nexttech.ro](https://www.nexttech.ro/)
 
@@ -48,9 +49,9 @@ _Cluj-Napoca, Romania / Nuremberg, Germany_
 _Nuremberg, Germany_
 
 - Developed a suite of customer-facing (B2B) iOS libraries delivering banking and trading features (30+ modules).
-- Supported customer integration of the B2B libraries for 3 other banks in the group: BNL, BNP BDDF, and Fortis
-- Reconstructed the SDLC, raised team productivity by enforcing templates & processes (ticketing, PRD, tech docs, CMS handoff, PRs). Standardized and expanded quality control (local checks, CI scanners, integration tests)
-- Lead developer for Consorsbank Banking App in area like Card Management, Apple Pay, User Data Security
+- Supported customer integration of the B2B libraries for 3 other banks in the group: BNL, BNP BDDF, and Fortis.
+- Reconstructed the SDLC and raised team productivity by enforcing templates & processes (ticketing, PRD, tech docs, CMS handoff, PRs). Standardized and expanded quality control (local checks, CI scanners, integration tests).
+- Lead developer for the Consorsbank Banking App in areas like Card Management, Apple Pay, User Data Security.
 
 [https://www.consorsbank.de/web/Service-Beratung/Mobile-App](https://www.consorsbank.de/web/Service-Beratung/Mobile-App)
 
