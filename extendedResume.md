@@ -2,7 +2,7 @@
 
 _Engineering Manager & Technical Lead | Mobile Products_
 
-hello@mircea.app · +40745652950 · On-site, Hybrid EU / UK · [https://mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
+hello@mircea.app · +49 179 1681176 · On-site, Hybrid EU / UK · [https://mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
 
 ## Summary
 
@@ -134,16 +134,6 @@ _Senior iOS Developer · Feb 2016 – Apr 2019_
   - Security features (privacy screen blockers, data encryption, secure user sessions, transition to secure stores).
 
 [https://www.consorsbank.de/web/Service-Beratung/Mobile-App](https://www.consorsbank.de/web/Service-Beratung/Mobile-App)
-
-### iGama Apps — Software Engineer & Co-founder (Dec 2015 – Apr 2017)
-
-_Cluj-Napoca, Romania_
-
-Added a cornerstone to a small but energetic mobile development studio.
-
-Combined the roles of software engineer, technical advisor on internal projects, and co-administrator.
-
-[https://igamaapps.com](https://igamaapps.com/)
 
 ### Garmin — Senior iOS Developer (Sep 2013 – Feb 2016)
 
