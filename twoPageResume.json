@@ -17,17 +17,17 @@
     "headline": "Engineering Manager & Technical Lead | Mobile Products",
     "email": "hello@mircea.app",
     "phone": "+49 179 1681176",
-    "location": "On-site, Hybrid EU / UK",
+    "location": "EU On-site / Hybrid",
     "website": {
       "url": "https://mircea.app",
       "label": "mircea.app"
     },
     "customFields": [
       {
-        "id": "01a14569-5a07-7488-896f-6b9552dc462b",
-        "icon": "flag",
-        "text": "EN-C2, DE-B1",
-        "link": ""
+        "id": "01a20a49-31a5-7036-ac22-5e8f74c57d94",
+        "icon": "linkedin-logo",
+        "text": "linkedIn",
+        "link": "https://www.linkedin.com/in/mirceavasiliniuc/"
       },
       {
         "id": "01a1456a-be87-761b-8b12-4acd1050213a",
@@ -36,10 +36,10 @@
         "link": "https://github.com/mvasiliniuc/resume/blob/main/resume.pdf"
       },
       {
-        "id": "01a20a49-31a5-7036-ac22-5e8f74c57d94",
-        "icon": "linkedin-logo",
-        "text": "linkedIn",
-        "link": "https://www.linkedin.com/in/mirceavasiliniuc/"
+        "id": "01a14569-5a07-7488-896f-6b9552dc462b",
+        "icon": "flag",
+        "text": "EN-C2, DE-B1",
+        "link": ""
       }
     ]
   },
