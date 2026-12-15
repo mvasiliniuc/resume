@@ -2,7 +2,7 @@
 
 _Engineering Manager & Technical Lead | Mobile Products_
 
-hello@mircea.app · +49 179 1681176 · On-site, Hybrid EU / UK · [https://mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
+hello@mircea.app · +49 179 1681176 · EU On-site / Hybrid · [mircea.app](https://mircea.app/) · [linkedIn](https://www.linkedin.com/in/mirceavasiliniuc/) · EN: C2, DE: B1
 
 ## Summary
 
@@ -10,7 +10,7 @@ I'm an engineering leader specialising in large-scale, mobile-first products.
 
 In my latest leadership role, I built a mobile department from the ground up, growing it to **34 specialists**. Together we delivered **banking** and **trading** apps used by more than **1.5 million people**.
 
-I have **15+ years **of experience, mostly in the **financial** **sector** and **consumer technology**, as an engineering manager, delivery manager, staff mobile engineer, co-founder and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
+I have **15+ years **of experience, mostly in the **financial** **sector** and **consumer technology**, as an engineering manager, delivery manager, staff mobile engineer and mentor. Right now I'm focused on bringing AI-driven workflows into regulated development environments.
 
 What I'm interested in:
 
@@ -84,7 +84,7 @@ _Lead Mobile Engineer · Apr 2019 – Jun 2025_
 - Led the core team that designed and implemented critical features: user migration, client onboarding, authentication, authorization, and transactions (PSD2/SCA).
 - Contributed to the business direction of multiple features, drawing on mobile ecosystem knowledge (OS specifics, trends, specific UX) and banking/trading particularities.
 - Designed Client–Backend Contracts and APIs.
-- Built MVPs for planned features, such as cryptography synchronisation across all three platforms (iOS, Android and the Java backend), using Docker containers to isolate future backend modules.
+- Built or reviewed MVPs for planned features, such as cryptography synchronisation across all three platforms (iOS, Android and the Java backend), using Docker containers to isolate future backend modules.
 - Built or integrated Analytics Frameworks. Business data gathering via Adobe and technical via internal tools.
 - Designed and implemented multiple networking modules besides RESTful: real-time data (Secure Chat Support), long pulling (Transaction Authorization).
 

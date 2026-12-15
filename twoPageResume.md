@@ -39,7 +39,7 @@ _Cluj-Napoca, Romania / Nuremberg, Germany_
 - Added in-app health-check tools: logging modules, user-facing error codes, app usage metrics, technical analytics and remote troubleshooting; These minimised production issues and maintained a 99% crash-free session rate, with a mean time to detection of 24h and a mean time to resolution of 48h.
 - Added performance checks to objectively measure app responsiveness across all devices: profiling, main-thread monitoring, app bundle validation and app launch monitoring.
 - Took part in go/no-go decisions and anticipated risk in sensitive areas. E.g. pushed to hold back a Transaction Authorisation extension until it was behind a feature flag, documented its blast radius and proposed a trade-off.
-- Built MVPs for planned features, such as cryptography synchronisation across all three platforms (iOS, Android and the Java backend), using Docker containers to isolate future backend modules.
+- Built or reviewed MVPs for planned features, such as cryptography synchronisation across all three platforms (iOS, Android and the Java backend), using Docker containers to isolate future backend modules.
 - Set up communication channels as needed and kept information flowing quickly between the Development, Product & Stakeholders, Design, Services, Data, CMS, Compliance, DevOps and Security teams, on projects with 40+ mobile developers and 100+ contributors.
 
 [https://www.nexttech.ro](https://www.nexttech.ro/)
